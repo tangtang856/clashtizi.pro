@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Clash 订阅、内核与客户端三层结构图">
+  <rect width="800" height="450" fill="#E0F2FE"/>
+  <g transform="translate(88,118)">
+    <rect x="0" y="0" width="188" height="214" rx="18" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <circle cx="94" cy="64" r="28" fill="#E0F2FE"/><text x="94" y="71" text-anchor="middle" font-size="18" font-weight="800" fill="#0284C7">1</text>
+    <text x="94" y="128" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">订阅配置</text>
+    <text x="94" y="158" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#6E6E73">YAML 节点与规则</text>
+    <text x="94" y="180" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#0284C7">Subscription</text>
+
+    <path d="M196 107 H212" stroke="#0284C7" stroke-width="3"/>
+
+    <rect x="218" y="0" width="188" height="214" rx="18" fill="#0284C7"/>
+    <circle cx="312" cy="64" r="28" fill="#FFFFFF"/><text x="312" y="71" text-anchor="middle" font-size="18" font-weight="800" fill="#0284C7">2</text>
+    <text x="312" y="128" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">转发内核</text>
+    <text x="312" y="158" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#E0F2FE">分流 / DNS / 策略</text>
+    <text x="312" y="180" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#BAE6FD">Mihomo Core</text>
+
+    <path d="M414 107 H430" stroke="#0284C7" stroke-width="3"/>
+
+    <rect x="436" y="0" width="188" height="214" rx="18" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+    <circle cx="530" cy="64" r="28" fill="#EEF2FF"/><text x="530" y="71" text-anchor="middle" font-size="18" font-weight="800" fill="#4F46E5">3</text>
+    <text x="530" y="128" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">图形客户端</text>
+    <text x="530" y="158" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#6E6E73">导入 / 切换 / 日志</text>
+    <text x="530" y="180" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#4F46E5">GUI Client</text>
+  </g>
+</svg>

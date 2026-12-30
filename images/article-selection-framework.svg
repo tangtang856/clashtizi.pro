@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="机场选购五维评估框架示意图">
+  <rect width="800" height="450" fill="#EEF2FF"/>
+  <rect x="86" y="64" width="628" height="322" rx="22" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="400" y="118" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="800" fill="#1D1D1F">机场选购五个核心评估维度</text>
+  <g transform="translate(122,158)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="0" y="0" width="166" height="82" rx="14" fill="#EEF2FF"/><text x="83" y="34" text-anchor="middle" font-size="14" font-weight="800" fill="#4F46E5">01 计费周期</text><text x="83" y="58" text-anchor="middle" font-size="12" fill="#6E6E73">优先月付验证</text>
+    <rect x="184" y="0" width="166" height="82" rx="14" fill="#E0F2FE"/><text x="267" y="34" text-anchor="middle" font-size="14" font-weight="800" fill="#0284C7">02 线路透明</text><text x="267" y="58" text-anchor="middle" font-size="12" fill="#6E6E73">核对倍率与架构</text>
+    <rect x="368" y="0" width="166" height="82" rx="14" fill="#D1FAE5"/><text x="451" y="34" text-anchor="middle" font-size="14" font-weight="800" fill="#059669">03 Clash 兼容</text><text x="451" y="58" text-anchor="middle" font-size="12" fill="#6E6E73">标准 YAML 订阅</text>
+    <rect x="92" y="102" width="166" height="82" rx="14" fill="#FEF3C7"/><text x="175" y="136" text-anchor="middle" font-size="14" font-weight="800" fill="#D97706">04 晚高峰体验</text><text x="175" y="160" text-anchor="middle" font-size="12" fill="#6E6E73">20:00–23:00 观察</text>
+    <rect x="276" y="102" width="166" height="82" rx="14" fill="#FCE7F3"/><text x="359" y="136" text-anchor="middle" font-size="14" font-weight="800" fill="#DB2777">05 售后公告</text><text x="359" y="160" text-anchor="middle" font-size="12" fill="#6E6E73">维护记录与透明</text>
+  </g>
+</svg>

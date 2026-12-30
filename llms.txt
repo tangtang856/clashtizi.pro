@@ -1,0 +1,33 @@
+# ClashTizi 机场节点知识库
+
+> 围绕机场推荐与clash推荐整理的轻量化中文知识库，收录 15 个品牌价格流量档案、选购方法论、Clash 知识库与跨平台教程。
+
+正式域名：https://clashtizi.pro/
+数据核验日期（品牌资料核验日期 2026-11-26）
+
+## 15 个收录品牌
+
+- [微风网络 Breezenet](https://clashtizi.pro/reviews/breezenet.html): ¥8/月起 / 200 GB/月 / IEPL/IPLC专线 / 优惠码 weifeng90
+- [暮光网络](https://clashtizi.pro/reviews/muguang.html): ¥20/月起 / 120 GB/月 / 专线节点架构
+- [飞猫云](https://clashtizi.pro/reviews/feimaoyun.html): ¥7/月起* / 150 GB/月 / IEPL/IPLC与中转混合 / 优惠码 flycat888
+- [大佬云](https://clashtizi.pro/reviews/dalaoyun.html): ¥18/月起 / 180 GB/月 / 骨干中转/专线
+- [无忧](https://clashtizi.pro/reviews/wuyou.html): ¥19/月起 / 100 GB/月 / IPLC专线 / 优惠码 wuyou666
+- [灵猫](https://clashtizi.pro/reviews/lingmao.html): ¥25/月起 / 150 GB/月 / IPLC纯专线
+- [闪跃 FlashLeap](https://clashtizi.pro/reviews/flashleap.html): ¥24/月起 / 150 GB/月 / IPLC纯专线 / 优惠码 shanyue
+- [萤火虫（Firefly）](https://clashtizi.pro/reviews/firefly.html): ¥8/月起* / 60 GB/月 / 多线BGP优化线路 / 优惠码 firefly
+- [跨界](https://clashtizi.pro/reviews/kuajie.html): ¥20/月起 / 120 GB/月 / 全专线架构
+- [隐形人](https://clashtizi.pro/reviews/yinxingren.html): ¥24/月起 / 144 GB/月 / IEPL纯专线 / 优惠码 yxr888
+- [飞V](https://clashtizi.pro/reviews/feiv.html): ¥4.9/月起 / 100 GB/月 / 优化线路
+- [梯子云 LadderCloud](https://clashtizi.pro/reviews/laddercloud.html): ¥25/月起 / 125 GB/月 / 优化中转/专线
+- [浪网 WaveNet](https://clashtizi.pro/reviews/wavenet.html): ¥30/月起 / 150 GB/月 / 自研优化线路
+- [灵动云](https://clashtizi.pro/reviews/lingdongcloud.html): ¥20/月起 / 100 GB/月 / 优化节点
+- [全球云](https://clashtizi.pro/reviews/quanqiuyun.html): ¥20/月起 / 120 GB/月 / 中转优化 / 优惠码 tt88
+
+## 核心栏目
+
+- [机场推荐](https://clashtizi.pro/recommendations/index.html)
+- [Clash 知识库](https://clashtizi.pro/clash/index.html)
+- [机场排行](https://clashtizi.pro/rankings/index.html)
+- [机场测评](https://clashtizi.pro/reviews/index.html)
+- [使用教程](https://clashtizi.pro/tutorials/index.html)
+- [博客文章](https://clashtizi.pro/blog/index.html)

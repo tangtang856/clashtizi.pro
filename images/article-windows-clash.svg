@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Windows Clash 客户端安装与配置示意图">
+  <rect width="800" height="450" fill="#EEF2FF"/>
+  <rect x="110" y="56" width="580" height="320" rx="18" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.5"/>
+  <rect x="110" y="56" width="580" height="42" rx="18" fill="#1D1D1F"/>
+  <rect x="110" y="80" width="580" height="18" fill="#1D1D1F"/>
+  <circle cx="138" cy="77" r="6" fill="#EF4444"/><circle cx="158" cy="77" r="6" fill="#F59E0B"/><circle cx="178" cy="77" r="6" fill="#10B981"/>
+  <text x="205" y="82" font-family="ui-monospace, monospace" font-size="13" fill="#E5E7EB">Windows 11 · Clash 客户端</text>
+  <!-- Left sidebar inside app -->
+  <rect x="130" y="116" width="128" height="240" rx="10" fill="#F5F5F7"/>
+  <rect x="142" y="132" width="104" height="30" rx="7" fill="#4F46E5"/>
+  <text x="194" y="152" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">规则模式 Rule</text>
+  <rect x="142" y="174" width="104" height="26" rx="7" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="194" y="191" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#424245">订阅 Profiles</text>
+  <rect x="142" y="210" width="104" height="26" rx="7" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="194" y="227" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#424245">代理 Proxies</text>
+  <rect x="142" y="246" width="104" height="26" rx="7" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="194" y="263" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#424245">日志 Logs</text>
+  <!-- Main panel -->
+  <rect x="278" y="116" width="390" height="72" rx="12" fill="#F5F5F7"/>
+  <text x="298" y="147" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#1D1D1F">系统代理（System Proxy）</text>
+  <text x="298" y="172" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#6E6E73">推荐浏览器与日常桌面办公开启</text>
+  <rect x="592" y="138" width="54" height="28" rx="14" fill="#10B981"/>
+  <circle cx="632" cy="152" r="10" fill="#FFFFFF"/>
+  <!-- Nodes row -->
+  <rect x="278" y="206" width="122" height="68" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="339" y="236" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#3730A3">自动选择</text>
+  <text x="339" y="258" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#4F46E5">URL-Test</text>
+  <rect x="412" y="206" width="122" height="68" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="473" y="236" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#1D1D1F">节点选择</text>
+  <text x="473" y="258" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#6E6E73">Select</text>
+  <rect x="546" y="206" width="122" height="68" rx="10" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.5"/>
+  <text x="607" y="236" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#065F46">国内直连</text>
+  <text x="607" y="258" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#059669">DIRECT</text>
+  <!-- Bottom bar -->
+  <rect x="278" y="292" width="390" height="64" rx="10" fill="#FDF2F8"/>
+  <text x="298" y="320" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#BE185D">快速验证：国内直连 · 海外规则分流</text>
+  <text x="298" y="342" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#6E6E73">退出前请先关闭系统代理开关，避免浏览器残留端口</text>
+</svg>

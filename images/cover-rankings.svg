@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="机场排行与维度对比封面图">
+  <rect width="800" height="450" fill="#F5F5F7"/>
+  <rect x="78" y="66" width="644" height="318" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="118" y="118" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="800" fill="#1D1D1F">多维评分与排行维度</text>
+  <text x="118" y="146" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" fill="#6E6E73">稳定性 · 价格透明 · Clash 兼容 · 售后记录</text>
+  <!-- Bar 1 -->
+  <text x="118" y="198" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" fill="#424245">稳定性</text>
+  <rect x="210" y="182" width="440" height="22" rx="11" fill="#ECECF0"/>
+  <rect x="210" y="182" width="380" height="22" rx="11" fill="#4F46E5"/>
+  <text x="670" y="199" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#4F46E5">35%</text>
+  <!-- Bar 2 -->
+  <text x="118" y="246" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" fill="#424245">性价比</text>
+  <rect x="210" y="230" width="440" height="22" rx="11" fill="#ECECF0"/>
+  <rect x="210" y="230" width="290" height="22" rx="11" fill="#DB2777"/>
+  <text x="670" y="247" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#DB2777">25%</text>
+  <!-- Bar 3 -->
+  <text x="118" y="294" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" fill="#424245">兼容性</text>
+  <rect x="210" y="278" width="440" height="22" rx="11" fill="#ECECF0"/>
+  <rect x="210" y="278" width="245" height="22" rx="11" fill="#4F46E5"/>
+  <text x="670" y="295" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#4338CA">20%</text>
+  <!-- Bar 4 -->
+  <text x="118" y="342" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="600" fill="#424245">透明度</text>
+  <rect x="210" y="326" width="440" height="22" rx="11" fill="#ECECF0"/>
+  <rect x="210" y="326" width="245" height="22" rx="11" fill="#6E6E73"/>
+  <text x="670" y="343" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#6E6E73">20%</text>
+</svg>

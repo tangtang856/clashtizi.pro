@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="博客文章与避坑指南封面图">
+  <rect width="800" height="450" fill="#ECECF0"/>
+  <rect x="92" y="70" width="616" height="310" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="136" y="118" width="108" height="30" rx="6" fill="#1D1D1F"/>
+  <text x="190" y="139" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">博客专栏</text>
+  <rect x="136" y="176" width="380" height="24" rx="6" fill="#1D1D1F"/>
+  <rect x="136" y="220" width="520" height="12" rx="6" fill="#E5E7EB"/>
+  <rect x="136" y="246" width="486" height="12" rx="6" fill="#E5E7EB"/>
+  <rect x="136" y="272" width="410" height="12" rx="6" fill="#E5E7EB"/>
+  <g transform="translate(136,312)">
+    <rect x="0" y="0" width="86" height="26" rx="13" fill="#EEF2FF"/>
+    <text x="43" y="18" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600" fill="#4F46E5">避坑</text>
+    <rect x="98" y="0" width="86" height="26" rx="13" fill="#EEF2FF"/>
+    <text x="141" y="18" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600" fill="#DB2777">协议</text>
+    <rect x="196" y="0" width="86" height="26" rx="13" fill="#ECECF0"/>
+    <text x="239" y="18" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600" fill="#6E6E73">安全</text>
+  </g>
+</svg>

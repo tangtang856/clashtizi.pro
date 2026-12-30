@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="订阅链接安全防护与 Token 保护示意图">
+  <rect width="800" height="450" fill="#EEF2FF"/>
+  <rect x="96" y="72" width="608" height="306" rx="22" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <!-- Shield -->
+  <g transform="translate(150,126)">
+    <path d="M80 0 L150 28 V96 C150 144 118 178 80 198 C42 178 10 144 10 96 V28 Z" fill="#4F46E5"/>
+    <path d="M56 98 L74 116 L108 78" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="356" y="160" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="26" font-weight="800" fill="#1D1D1F">订阅链接 = 账号凭证</text>
+  <rect x="356" y="182" width="300" height="38" rx="8" fill="#F5F5F7" stroke="#E5E7EB"/>
+  <text x="372" y="206" font-family="ui-monospace, monospace" font-size="13" fill="#6E6E73">https://.../sub?token=••••••••</text>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" fill="#424245">
+    <text x="356" y="256">01. 截图与发日志前务必打码脱敏</text>
+    <text x="356" y="286">02. 谨慎使用未知在线订阅转换站</text>
+    <text x="356" y="316">03. 怀疑泄露立即重置订阅 Token</text>
+  </g>
+</svg>

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>使用教程（30 篇跨平台 Clash 配置与排障指南） | ClashTizi 机场节点知识库</title>
+  <meta name="description" content="收录 30 篇覆盖 Windows、macOS、Linux、Android、iOS、规则覆写、策略组与排障的 Clash 分步使用教程。">
+  <meta name="keywords" content="Clash教程,Windows Clash,macOS Clash,Android Clash,iOS订阅导入,排障教程">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://clashtizi.pro/tutorials/index.html">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="sitemap" href="../sitemap.xml">
+  <link rel="alternate" type="application/rss+xml" title="ClashTizi 机场节点知识库 RSS 订阅" href="https://clashtizi.pro/rss.xml">
+  <meta name="author" content="ClashTizi 编辑部">
+  <meta name="theme-color" content="#4F46E5">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="ClashTizi 机场节点知识库">
+  <meta property="og:title" content="使用教程（30 篇跨平台 Clash 配置与排障指南）">
+  <meta property="og:description" content="收录 30 篇覆盖 Windows、macOS、Linux、Android、iOS、规则覆写、策略组与排障的 Clash 分步使用教程。">
+  <meta property="og:url" content="https://clashtizi.pro/tutorials/index.html">
+  <meta property="og:image" content="https://clashtizi.pro/images/cover-tutorials.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="使用教程（30 篇跨平台 Clash 配置与排障指南）">
+  <meta name="twitter:description" content="收录 30 篇覆盖 Windows、macOS、Linux、Android、iOS、规则覆写、策略组与排障的 Clash 分步使用教程。">
+  <meta name="twitter:image" content="https://clashtizi.pro/images/cover-tutorials.svg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://clashtizi.pro/#organization","name":"ClashTizi 机场节点知识库","url":"https://clashtizi.pro/","logo":{"@type":"ImageObject","url":"https://clashtizi.pro/images/favicon.svg"}},{"@type":"WebSite","@id":"https://clashtizi.pro/#website","url":"https://clashtizi.pro/","name":"ClashTizi 机场节点知识库","inLanguage":"zh-CN","publisher":{"@id":"https://clashtizi.pro/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://clashtizi.pro/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://clashtizi.pro/tutorials/index.html"}]}]}</script>
+  <script>
+    (function () {
+      try {
+        var s = localStorage.getItem('clashtizi-theme');
+        document.documentElement.setAttribute('data-theme', s === 'dark' || s === 'light' ? s : 'light');
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="ClashTizi 机场节点知识库 首页">
+        <svg class="brand-mark" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><defs><linearGradient id="ct-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4F46E5"></stop><stop offset="100%" stop-color="#DB2777"></stop></linearGradient></defs><rect width="64" height="64" rx="18" fill="url(#ct-grad)"></rect><path d="M18 42L32 16L46 42" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M23 34H41" fill="none" stroke="#FBCFE8" stroke-width="4.5" stroke-linecap="round"></path><circle cx="32" cy="16" r="4.5" fill="#FFFFFF"></circle></svg>
+        <span>ClashTizi 知识库</span>
+      </a>
+      <nav class="primary-nav" aria-label="主导航">
+        <a href="../index.html">首页</a><a href="../recommendations/index.html">机场推荐</a><a href="../clash/index.html">Clash 知识库</a><a href="../rankings/index.html">机场排行</a><a href="../reviews/index.html">机场测评</a><a href="index.html" aria-current="page">使用教程</a><a href="../blog/index.html">博客文章</a><a href="../categories/index.html">分类归档</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn contact-btn" href="../contact.html" id="contact-modal-trigger" aria-haspopup="dialog" aria-controls="contact-modal" title="联络我们（Gmail / Telegram）"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg><span>联络我们</span></a>
+        <a class="icon-btn" href="../search.html" aria-label="站内搜索" title="站内搜索"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.35-4.35"></path></svg><span class="sr-only">搜索</span></a>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="切换浅色或深色主题" title="切换主题"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg><span>主题</span></button>
+        <button type="button" class="icon-btn menu-toggle" id="mobile-menu-open" aria-label="打开导航菜单" aria-controls="mobile-drawer" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg><span>菜单</span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="移动端导航菜单">
+    <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head"><strong>ClashTizi 机场节点知识库</strong><button type="button" class="icon-btn" id="mobile-menu-close" aria-label="关闭导航菜单">关闭</button></div>
+      <form class="mobile-search-form" action="../search.html" method="get" role="search"><label class="sr-only" for="mobile-search-input">搜索</label><input id="mobile-search-input" class="input" type="search" name="q" placeholder="搜索文章、教程、品牌..."><button class="btn btn-primary" type="submit" style="padding:0.45rem 0.85rem;">搜</button></form>
+      <nav aria-label="移动端主导航"><ul class="mobile-nav-list"><li><a href="../index.html">首页</a></li><li><a href="../recommendations/index.html">机场推荐</a></li><li><a href="../clash/index.html">Clash 知识库</a></li><li><a href="../rankings/index.html">机场排行</a></li><li><a href="../reviews/index.html">机场测评</a></li><li><a href="index.html" aria-current="page">使用教程</a></li><li><a href="../blog/index.html">博客文章</a></li><li><a href="../categories/index.html">分类归档</a></li></ul></nav>
+      <nav aria-label="辅助导航" style="border-top:1px solid var(--border);padding-top:1rem;"><ul class="mobile-nav-list"><li><a href="../about.html">关于本站</a></li><li><a href="../contact.html">联系我们</a></li><li><a href="../privacy.html">隐私说明</a></li><li><a href="../archive.html">时间归档</a></li></ul></nav>
+    </div>
+  </div>
+  <script src="../js/main.js" defer></script>
+  <main id="main-content" class="site-main">
+    <div class="container"><nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><span aria-current="page">使用教程</span></li></ol></nav></div>
+    
+      <section class="page-hero">
+        <div class="container">
+          <div class="page-hero-inner has-cover">
+            <div>
+              <span class="badge">共 30 篇教程</span>
+              <h1>使用教程</h1>
+              <p class="page-hero-desc">按平台与进阶主题整理的 30 篇实操教程，覆盖桌面端、移动端、规则覆写、订阅维护与故障排查。</p>
+              <div class="filter-pills">
+                <a class="tag-chip" href="#Windows%20%E4%B8%8E%E6%A1%8C%E9%9D%A2%E7%AB%AF">Windows 与桌面端</a><a class="tag-chip" href="#Android%20%E4%B8%8E%20iOS%20%E7%A7%BB%E5%8A%A8%E7%AB%AF">Android 与 iOS 移动端</a><a class="tag-chip" href="#%E8%A7%84%E5%88%99%E3%80%81%E7%AD%96%E7%95%A5%E7%BB%84%E4%B8%8E%E8%AE%A2%E9%98%85%E8%BF%9B%E9%98%B6">规则、策略组与订阅进阶</a><a class="tag-chip" href="#%E8%B7%AF%E7%94%B1%E5%99%A8%E3%80%81%E6%8E%92%E9%9A%9C%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7">路由器、排障与开发工具</a>
+              </div>
+            </div>
+            <div class="page-hero-cover"><img src="../images/cover-tutorials.svg" alt="30 篇跨平台 Clash 使用教程封面" width="800" height="450"></div>
+          </div>
+        </div>
+      </section>
+      <div class="container"><section id="Windows%20%E4%B8%8E%E6%A1%8C%E9%9D%A2%E7%AB%AF" class="section-block" style="padding-top: 2.25rem;">
+      <div class="section-header">
+        <div><h2>Windows 与桌面端</h2><p>共 7 篇分步实操教程。</p></div>
+      </div>
+      <div class="grid-3">
+        <article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">Windows教程</span></div>
+                <h3><a href="windows-clash-quick-start.html">Windows 上配置 Clash 客户端分步教程</a></h3>
+                <p class="entry-card-excerpt">面向新手的 Windows Clash 客户端分步配置指南，涵盖安全下载、导入订阅链接、切换 Rule 规则模式、开启系统代理与基础验证。</p>
+                <div class="entry-card-foot"><span>2026-12-29</span><a href="windows-clash-quick-start.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">Windows教程</span></div>
+                <h3><a href="windows-tun-mode-guide.html">Windows 开启 TUN 模式接管终端与软件教程</a></h3>
+                <p class="entry-card-excerpt">Windows 开启 TUN 模式接管终端与软件教程：适用于 Windows 10 / 11，系统代理只影响浏览器等遵循代理设置的软件；开启 TUN 模式后，绝大多数命令行工具与桌面客户端都能按规则分流。</p>
+                <div class="entry-card-foot"><span>2026-12-28</span><a href="windows-tun-mode-guide.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">Windows教程</span></div>
+                <h3><a href="windows-auto-start-and-tray.html">Windows 设置 Clash 开机自启与托盘快捷切换</a></h3>
+                <p class="entry-card-excerpt">Windows 设置 Clash 开机自启与托盘快捷切换：适用于 Windows 10 / 11，适合每天开机办公的用户，避免每次手动打开软件和反复切换模式。</p>
+                <div class="entry-card-foot"><span>2026-12-27</span><a href="windows-auto-start-and-tray.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">Windows教程</span></div>
+                <h3><a href="windows-system-proxy-cleanup.html">Windows 退出后残留系统代理导致断网修复教程</a></h3>
+                <p class="entry-card-excerpt">Windows 退出后残留系统代理导致断网修复教程：适用于 Windows 10 / 11，当软件异常闪退或强制结束进程时，浏览器可能继续连接已失效的本地端口，按本教程一分钟即可恢复。</p>
+                <div class="entry-card-foot"><span>2026-12-26</span><a href="windows-system-proxy-cleanup.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">桌面端教程</span></div>
+                <h3><a href="macos-clash-setup-guide.html">macOS（Apple Silicon / Intel）配置 Clash 教程</a></h3>
+                <p class="entry-card-excerpt">macOS（Apple Silicon / Intel）配置 Clash 教程：适用于 macOS 13+，详细讲解 Mac 平台选包、隐私权限提醒与订阅导入完整流程。</p>
+                <div class="entry-card-foot"><span>2026-12-25</span><a href="macos-clash-setup-guide.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">桌面端教程</span></div>
+                <h3><a href="macos-tun-and-terminal-proxy.html">macOS 终端 Git 与 Homebrew 走 Clash 代理配置</a></h3>
+                <p class="entry-card-excerpt">macOS 终端 Git 与 Homebrew 走 Clash 代理配置：适用于 macOS 13+，帮开发者优雅解决 macOS 终端下 Homebrew、Git 与包管理器拉取缓慢的问题。</p>
+                <div class="entry-card-foot"><span>2026-12-24</span><a href="macos-tun-and-terminal-proxy.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">桌面端教程</span></div>
+                <h3><a href="linux-mihomo-cli-setup.html">Linux 命令行部署 Mihomo 内核基础教程</a></h3>
+                <p class="entry-card-excerpt">Linux 命令行部署 Mihomo 内核基础教程：适用于 Ubuntu / Debian / Arch，面向 Linux 桌面或开发机用户的无 GUI 轻量化运行入门教程。</p>
+                <div class="entry-card-foot"><span>2026-12-23</span><a href="linux-mihomo-cli-setup.html">查看步骤 →</a></div>
+              </div>
+            </article>
+      </div>
+    </section><section id="Android%20%E4%B8%8E%20iOS%20%E7%A7%BB%E5%8A%A8%E7%AB%AF" class="section-block" style="padding-top: 2.25rem;">
+      <div class="section-header">
+        <div><h2>Android 与 iOS 移动端</h2><p>共 7 篇分步实操教程。</p></div>
+      </div>
+      <div class="grid-3">
+        <article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">移动端教程</span></div>
+                <h3><a href="mobile-clash-import-guide.html">Android 与 iOS 导入 Clash 订阅与日常维护教程</a></h3>
+                <p class="entry-card-excerpt">讲解 Android 与 iOS 移动设备导入 Clash 订阅链接、配置规则模式、优化后台省电与更新订阅的通用步骤与注意事项。</p>
+                <div class="entry-card-foot"><span>2026-12-29</span><a href="mobile-clash-import-guide.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">移动端教程</span></div>
+                <h3><a href="android-per-app-proxy-guide.html">Android 配置分应用代理省电教程</a></h3>
+                <p class="entry-card-excerpt">Android 配置分应用代理省电教程：适用于 Android 10+，只让需要代理的应用经过隧道，既能明显省电，也能避免国内银行/视频应用误受影响。</p>
+                <div class="entry-card-foot"><span>2026-12-22</span><a href="android-per-app-proxy-guide.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">移动端教程</span></div>
+                <h3><a href="android-background-keepalive.html">Android 关闭激进省电与后台保活设置教程</a></h3>
+                <p class="entry-card-excerpt">Android 关闭激进省电与后台保活设置教程：适用于 Android 10+，解决各品牌国产安卓系统在锁屏半小时后自动杀后台断连的常见问题。</p>
+                <div class="entry-card-foot"><span>2026-12-21</span><a href="android-background-keepalive.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">移动端教程</span></div>
+                <h3><a href="ios-subscription-update-guide.html">iOS 订阅自动更新与精简规则配置教程</a></h3>
+                <p class="entry-card-excerpt">iOS 订阅自动更新与精简规则配置教程：适用于 iOS 15+，让 iOS 客户端保持稳定轻快、避免因内存限制导致的隧道意外断开。</p>
+                <div class="entry-card-foot"><span>2026-12-20</span><a href="ios-subscription-update-guide.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">移动端教程</span></div>
+                <h3><a href="mobile-wifi-cellular-switch.html">手机 Wi-Fi 切换 4G/5G 断流处理教程</a></h3>
+                <p class="entry-card-excerpt">手机 Wi-Fi 切换 4G/5G 断流处理教程：适用于 Android / iOS，快速应对外出离家时从 Wi-Fi 切换到蜂窝网络后的短暂无网现象。</p>
+                <div class="entry-card-foot"><span>2026-12-19</span><a href="mobile-wifi-cellular-switch.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">移动端教程</span></div>
+                <h3><a href="tablet-multi-device-sync.html">平板与手机多设备同步订阅配置技巧</a></h3>
+                <p class="entry-card-excerpt">平板与手机多设备同步订阅配置技巧：适用于 iPadOS / Android 平板，规范管理手机、平板与笔记本的多端配置，避免超限或节点不一致。</p>
+                <div class="entry-card-foot"><span>2026-12-18</span><a href="tablet-multi-device-sync.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">移动端教程</span></div>
+                <h3><a href="mobile-lan-proxy-share.html">移动端允许局域网连接共享代理说明教程</a></h3>
+                <p class="entry-card-excerpt">移动端允许局域网连接共享代理说明教程：适用于 Android / iOS，临时让同局域网内的电视盒子或调试设备共享手机端分流代理的实用步骤。</p>
+                <div class="entry-card-foot"><span>2026-12-17</span><a href="mobile-lan-proxy-share.html">查看步骤 →</a></div>
+              </div>
+            </article>
+      </div>
+    </section><section id="%E8%A7%84%E5%88%99%E3%80%81%E7%AD%96%E7%95%A5%E7%BB%84%E4%B8%8E%E8%AE%A2%E9%98%85%E8%BF%9B%E9%98%B6" class="section-block" style="padding-top: 2.25rem;">
+      <div class="section-header">
+        <div><h2>规则、策略组与订阅进阶</h2><p>共 8 篇分步实操教程。</p></div>
+      </div>
+      <div class="grid-3">
+        <article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">规则教程</span></div>
+                <h3><a href="clash-rule-override-guide.html">使用覆写功能添加自定义分流规则教程</a></h3>
+                <p class="entry-card-excerpt">使用覆写功能添加自定义分流规则教程：适用于 Clash / Mihomo 全平台，避免直接修改远程订阅导致更新后改动丢失的正确长期维护方法。</p>
+                <div class="entry-card-foot"><span>2026-12-16</span><a href="clash-rule-override-guide.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">规则教程</span></div>
+                <h3><a href="clash-ai-proxy-group-setup.html">为 ChatGPT 与 Claude 单独建立固定策略组教程</a></h3>
+                <p class="entry-card-excerpt">为 ChatGPT 与 Claude 单独建立固定策略组教程：适用于 Clash / Mihomo 全平台，通过独立策略组减少因 IP 频繁变更导致的 AI 验证码与风控问题。</p>
+                <div class="entry-card-foot"><span>2026-12-15</span><a href="clash-ai-proxy-group-setup.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">规则教程</span></div>
+                <h3><a href="clash-streaming-group-setup.html">流媒体分流策略组与自动测速配置教程</a></h3>
+                <p class="entry-card-excerpt">流媒体分流策略组与自动测速配置教程：适用于 Clash / Mihomo 全平台，把影音流量与办公 AI 流量彻底隔离，既稳定又更省配额。</p>
+                <div class="entry-card-foot"><span>2026-12-14</span><a href="clash-streaming-group-setup.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">规则教程</span></div>
+                <h3><a href="clash-direct-bypass-setup.html">国内常用网站与局域网直连白名单配置教程</a></h3>
+                <p class="entry-card-excerpt">国内常用网站与局域网直连白名单配置教程：适用于 Clash / Mihomo 全平台，减少国内访问绕路与无谓套餐流量消耗的基础必修配置。</p>
+                <div class="entry-card-foot"><span>2026-12-13</span><a href="clash-direct-bypass-setup.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">订阅教程</span></div>
+                <h3><a href="clash-multi-subscription-manage.html">主力与备用双订阅共存切换教程</a></h3>
+                <p class="entry-card-excerpt">主力与备用双订阅共存切换教程：适用于 Clash / Mihomo 全平台，配合「主力 + 按量备用」策略，让关键工作与学习永不掉线。</p>
+                <div class="entry-card-foot"><span>2026-12-12</span><a href="clash-multi-subscription-manage.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">订阅教程</span></div>
+                <h3><a href="clash-auto-update-interval.html">设置远程订阅定时更新与失败重试教程</a></h3>
+                <p class="entry-card-excerpt">设置远程订阅定时更新与失败重试教程：适用于 Clash / Mihomo 全平台，及时同步节点 IP 变更与维护调整，避免长期不更新导致大面积超时。</p>
+                <div class="entry-card-foot"><span>2026-12-11</span><a href="clash-auto-update-interval.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">规则教程</span></div>
+                <h3><a href="clash-regex-node-filter.html">使用正则关键词按地区自动筛选节点教程</a></h3>
+                <p class="entry-card-excerpt">使用正则关键词按地区自动筛选节点教程：适用于 Mihomo 内核，节点数量上百时大幅提升日常切换效率。</p>
+                <div class="entry-card-foot"><span>2026-12-10</span><a href="clash-regex-node-filter.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">订阅教程</span></div>
+                <h3><a href="clash-config-backup-restore.html">导出、备份与迁移 Clash 配置文件教程</a></h3>
+                <p class="entry-card-excerpt">导出、备份与迁移 Clash 配置文件教程：适用于 全平台通用，换机或重装系统时 5 分钟内无痛恢复整套顺手配置。</p>
+                <div class="entry-card-foot"><span>2026-12-09</span><a href="clash-config-backup-restore.html">查看步骤 →</a></div>
+              </div>
+            </article>
+      </div>
+    </section><section id="%E8%B7%AF%E7%94%B1%E5%99%A8%E3%80%81%E6%8E%92%E9%9A%9C%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7" class="section-block" style="padding-top: 2.25rem;">
+      <div class="section-header">
+        <div><h2>路由器、排障与开发工具</h2><p>共 8 篇分步实操教程。</p></div>
+      </div>
+      <div class="grid-3">
+        <article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">排障教程</span></div>
+                <h3><a href="clash-dns-leak-check.html">DNS 泄露自检与基础分流配置教程</a></h3>
+                <p class="entry-card-excerpt">DNS 泄露自检与基础分流配置教程：适用于 全平台通用，教你通过标准自检判断解析是否绕过代理，降低访问异常与泄露风险。</p>
+                <div class="entry-card-foot"><span>2026-12-08</span><a href="clash-dns-leak-check.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">排障教程</span></div>
+                <h3><a href="clash-fakeip-filter-setup.html">使用 fake-ip-filter 解决软件兼容报错教程</a></h3>
+                <p class="entry-card-excerpt">使用 fake-ip-filter 解决软件兼容报错教程：适用于 Clash / Mihomo 全平台，轻松修复少数局域网工具、打印机或老旧桌面程序与 Fake-IP 冲突的问题。</p>
+                <div class="entry-card-foot"><span>2026-12-07</span><a href="clash-fakeip-filter-setup.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">排障教程</span></div>
+                <h3><a href="clash-log-reading-tutorial.html">从零看懂 Clash 日志定位连接故障教程</a></h3>
+                <p class="entry-card-excerpt">从零看懂 Clash 日志定位连接故障教程：适用于 全平台通用，学会看日志 30 秒自己定位问题，告别盲目重装客户端。</p>
+                <div class="entry-card-foot"><span>2026-12-06</span><a href="clash-log-reading-tutorial.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">排障教程</span></div>
+                <h3><a href="clash-timeout-fix-checklist.html">全节点显示 Timeout 分步排查教程</a></h3>
+                <p class="entry-card-excerpt">全节点显示 Timeout 分步排查教程：适用于 全平台通用，按固定顺序快速排查所有节点同时超时的常见根因。</p>
+                <div class="entry-card-foot"><span>2026-12-05</span><a href="clash-timeout-fix-checklist.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">开发教程</span></div>
+                <h3><a href="clash-git-and-npm-proxy.html">为 Git、npm 与 Python 配置本地代理教程</a></h3>
+                <p class="entry-card-excerpt">为 Git、npm 与 Python 配置本地代理教程：适用于 Windows / macOS / Linux，适合开发者加速代码仓库拉取与依赖安装而不必一直开 TUN 模式。</p>
+                <div class="entry-card-foot"><span>2026-12-04</span><a href="clash-git-and-npm-proxy.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">排障教程</span></div>
+                <h3><a href="clash-browser-extension-conflict.html">排查浏览器代理扩展与系统代理冲突教程</a></h3>
+                <p class="entry-card-excerpt">排查浏览器代理扩展与系统代理冲突教程：适用于 Chrome / Edge / Firefox，解决「别的软件都正常，偏偏浏览器打不开网页」的经典问题。</p>
+                <div class="entry-card-foot"><span>2026-12-03</span><a href="clash-browser-extension-conflict.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">排障教程</span></div>
+                <h3><a href="clash-ipv6-disable-guide.html">IPv6 环境引发分流异常的排查与处理教程</a></h3>
+                <p class="entry-card-excerpt">IPv6 环境引发分流异常的排查与处理教程：适用于 Windows / macOS / 路由器，帮助双栈家庭宽带用户彻底消除莫名其妙的规则漏网。</p>
+                <div class="entry-card-foot"><span>2026-12-28</span><a href="clash-ipv6-disable-guide.html">查看步骤 →</a></div>
+              </div>
+            </article><article class="entry-card">
+              <div class="entry-card-body">
+                <div class="entry-card-meta-top"><span class="badge">进阶教程</span></div>
+                <h3><a href="openwrt-clash-basic-intro.html">软路由 / OpenWrt 接入 Clash 基础入门教程</a></h3>
+                <p class="entry-card-excerpt">软路由 / OpenWrt 接入 Clash 基础入门教程：适用于 OpenWrt / 旁路由，帮助家庭多设备用户在接入路由器前先理清风险与核心概念。</p>
+                <div class="entry-card-foot"><span>2026-12-27</span><a href="openwrt-clash-basic-intro.html">查看步骤 →</a></div>
+              </div>
+            </article>
+      </div>
+    </section></div>
+    
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h2>ClashTizi 机场节点知识库</h2>
+          <p style="color:var(--text-muted);font-size:0.9rem;max-width:38ch;">围绕<strong>机场推荐与clash推荐</strong>整理的轻量化中文知识库，收录 15 家品牌档案、100 篇博客文章与 30 篇使用教程。</p>
+        </div>
+        <div class="footer-col"><h2>核心栏目</h2><ul><li><a href="../recommendations/index.html">机场推荐 (15)</a></li><li><a href="../clash/index.html">Clash 知识库 (4)</a></li><li><a href="../rankings/index.html">机场排行 (15)</a></li><li><a href="../reviews/index.html">机场测评 (16)</a></li></ul></div>
+        <div class="footer-col"><h2>教程与归档</h2><ul><li><a href="index.html">使用教程 (30)</a></li><li><a href="../blog/index.html">博客文章 (100)</a></li><li><a href="../categories/index.html">分类归档</a></li><li><a href="../archive.html">时间归档</a></li><li><a href="../search.html">站内搜索</a></li></ul></div>
+        <div class="footer-col"><h2>站点信息</h2><ul><li><a href="../about.html">关于本站</a></li><li><a href="../contact.html">联系我们</a></li><li><a href="../privacy.html">隐私说明</a></li><li><a href="../sitemap.xml">站点地图 (XML)</a></li><li><a href="../rss.xml">RSS 订阅</a></li><li><a href="../llms.txt">LLMs 索引</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 ClashTizi 机场节点知识库 (clashtizi.pro)</span><span>纯 HTML + 原生 CSS · 全部站内资源使用相对路径</span></div>
+    </div>
+  </footer>
+</body>
+</html>

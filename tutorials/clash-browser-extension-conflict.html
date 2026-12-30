@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>排查浏览器代理扩展与系统代理冲突教程 | ClashTizi 机场节点知识库</title>
+  <meta name="description" content="排查浏览器代理扩展与系统代理冲突教程：适用于 Chrome / Edge / Firefox，解决「别的软件都正常，偏偏浏览器打不开网页」的经典问题。">
+  <meta name="keywords" content="排查浏览器代理扩展与系统代理冲突教程,Chrome / Edge / Firefox,排障教程,Clash教程,Clash推荐,机场推荐">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://clashtizi.pro/tutorials/clash-browser-extension-conflict.html">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="sitemap" href="../sitemap.xml">
+  <link rel="alternate" type="application/rss+xml" title="ClashTizi 机场节点知识库 RSS 订阅" href="https://clashtizi.pro/rss.xml">
+  <meta name="author" content="ClashTizi 编辑部">
+  <meta name="theme-color" content="#4F46E5">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="ClashTizi 机场节点知识库">
+  <meta property="og:title" content="排查浏览器代理扩展与系统代理冲突教程">
+  <meta property="og:description" content="排查浏览器代理扩展与系统代理冲突教程：适用于 Chrome / Edge / Firefox，解决「别的软件都正常，偏偏浏览器打不开网页」的经典问题。">
+  <meta property="og:url" content="https://clashtizi.pro/tutorials/clash-browser-extension-conflict.html">
+  <meta property="og:image" content="https://clashtizi.pro/images/article-mobile-clash.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="排查浏览器代理扩展与系统代理冲突教程">
+  <meta name="twitter:description" content="排查浏览器代理扩展与系统代理冲突教程：适用于 Chrome / Edge / Firefox，解决「别的软件都正常，偏偏浏览器打不开网页」的经典问题。">
+  <meta name="twitter:image" content="https://clashtizi.pro/images/article-mobile-clash.svg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://clashtizi.pro/#organization","name":"ClashTizi 机场节点知识库","url":"https://clashtizi.pro/","logo":{"@type":"ImageObject","url":"https://clashtizi.pro/images/favicon.svg"}},{"@type":"WebSite","@id":"https://clashtizi.pro/#website","url":"https://clashtizi.pro/","name":"ClashTizi 机场节点知识库","inLanguage":"zh-CN","publisher":{"@id":"https://clashtizi.pro/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://clashtizi.pro/"},{"@type":"ListItem","position":2,"name":"使用教程","item":"https://clashtizi.pro/tutorials/index.html"},{"@type":"ListItem","position":3,"name":"排查浏览器代理扩展与系统代理冲突教程","item":"https://clashtizi.pro/tutorials/clash-browser-extension-conflict.html"}]},{"@type":"TechArticle","headline":"排查浏览器代理扩展与系统代理冲突教程","description":"排查浏览器代理扩展与系统代理冲突教程：适用于 Chrome / Edge / Firefox，解决「别的软件都正常，偏偏浏览器打不开网页」的经典问题。","datePublished":"2026-12-03","dateModified":"2026-12-30","author":{"@type":"Organization","name":"ClashTizi 编辑部","url":"https://clashtizi.pro/about.html"},"publisher":{"@id":"https://clashtizi.pro/#organization"}},{"@type":"HowTo","name":"排查浏览器代理扩展与系统代理冲突教程","description":"解决「别的软件都正常，偏偏浏览器打不开网页」的经典问题。","totalTime":"PT5M","step":[{"@type":"HowToStep","position":1,"name":"步骤 1","text":"打开浏览器扩展管理页检查代理类插件"},{"@type":"HowToStep","position":2,"name":"步骤 2","text":"临时停用与 Clash 同时接管的扩展"},{"@type":"HowToStep","position":3,"name":"步骤 3","text":"核对 Clash 系统代理端口与扩展端口是否一致"},{"@type":"HowToStep","position":4,"name":"步骤 4","text":"重启浏览器标签页复测连通"}]}]}</script>
+  <script>
+    (function () {
+      try {
+        var s = localStorage.getItem('clashtizi-theme');
+        document.documentElement.setAttribute('data-theme', s === 'dark' || s === 'light' ? s : 'light');
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="ClashTizi 机场节点知识库 首页">
+        <svg class="brand-mark" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><defs><linearGradient id="ct-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4F46E5"></stop><stop offset="100%" stop-color="#DB2777"></stop></linearGradient></defs><rect width="64" height="64" rx="18" fill="url(#ct-grad)"></rect><path d="M18 42L32 16L46 42" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M23 34H41" fill="none" stroke="#FBCFE8" stroke-width="4.5" stroke-linecap="round"></path><circle cx="32" cy="16" r="4.5" fill="#FFFFFF"></circle></svg>
+        <span>ClashTizi 知识库</span>
+      </a>
+      <nav class="primary-nav" aria-label="主导航">
+        <a href="../index.html">首页</a><a href="../recommendations/index.html">机场推荐</a><a href="../clash/index.html">Clash 知识库</a><a href="../rankings/index.html">机场排行</a><a href="../reviews/index.html">机场测评</a><a href="index.html" aria-current="page">使用教程</a><a href="../blog/index.html">博客文章</a><a href="../categories/index.html">分类归档</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn contact-btn" href="../contact.html" id="contact-modal-trigger" aria-haspopup="dialog" aria-controls="contact-modal" title="联络我们（Gmail / Telegram）"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg><span>联络我们</span></a>
+        <a class="icon-btn" href="../search.html" aria-label="站内搜索" title="站内搜索"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.35-4.35"></path></svg><span class="sr-only">搜索</span></a>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="切换浅色或深色主题" title="切换主题"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg><span>主题</span></button>
+        <button type="button" class="icon-btn menu-toggle" id="mobile-menu-open" aria-label="打开导航菜单" aria-controls="mobile-drawer" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg><span>菜单</span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="移动端导航菜单">
+    <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head"><strong>ClashTizi 机场节点知识库</strong><button type="button" class="icon-btn" id="mobile-menu-close" aria-label="关闭导航菜单">关闭</button></div>
+      <form class="mobile-search-form" action="../search.html" method="get" role="search"><label class="sr-only" for="mobile-search-input">搜索</label><input id="mobile-search-input" class="input" type="search" name="q" placeholder="搜索文章、教程、品牌..."><button class="btn btn-primary" type="submit" style="padding:0.45rem 0.85rem;">搜</button></form>
+      <nav aria-label="移动端主导航"><ul class="mobile-nav-list"><li><a href="../index.html">首页</a></li><li><a href="../recommendations/index.html">机场推荐</a></li><li><a href="../clash/index.html">Clash 知识库</a></li><li><a href="../rankings/index.html">机场排行</a></li><li><a href="../reviews/index.html">机场测评</a></li><li><a href="index.html" aria-current="page">使用教程</a></li><li><a href="../blog/index.html">博客文章</a></li><li><a href="../categories/index.html">分类归档</a></li></ul></nav>
+      <nav aria-label="辅助导航" style="border-top:1px solid var(--border);padding-top:1rem;"><ul class="mobile-nav-list"><li><a href="../about.html">关于本站</a></li><li><a href="../contact.html">联系我们</a></li><li><a href="../privacy.html">隐私说明</a></li><li><a href="../archive.html">时间归档</a></li></ul></nav>
+    </div>
+  </div>
+  <script src="../js/main.js" defer></script>
+  <main id="main-content" class="site-main">
+    <div class="container"><nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><a href="index.html">使用教程</a></li><li><span aria-current="page">排查浏览器代理扩展与系统代理冲突教程</span></li></ol></nav></div>
+    
+    <div class="container">
+      <div class="article-layout">
+        <article class="article-card">
+          <header class="article-header">
+            <div class="article-badges">
+              <a class="badge" href="index.html">使用教程 #28/30</a>
+              <span class="badge badge-muted">路由器、排障与开发工具</span>
+              <span class="badge badge-info">Chrome / Edge / Firefox</span>
+            </div>
+            <h1>排查浏览器代理扩展与系统代理冲突教程</h1>
+            <div class="article-summary"><strong>教程摘要：</strong>解决「别的软件都正常，偏偏浏览器打不开网页」的经典问题。</div>
+            <div class="article-meta-grid">
+              <span>适用环境：Chrome / Edge / Firefox</span>
+              <span>预计耗时：约 5 分钟</span>
+              <span>更新：<time datetime="2026-12-30">2026-12-30</time></span>
+            </div>
+          </header>
+
+          <figure class="article-cover">
+            <img src="../images/article-mobile-clash.svg" alt="排查浏览器代理扩展与系统代理冲突教程 示意图" width="800" height="450" loading="eager">
+          </figure>
+
+          <div class="prose">
+            <h2 id="prep">一、开始前准备</h2>
+            <ul>
+              <li>确认你使用的是从官方开源渠道获取的 Clash / Mihomo 兼容客户端（参考 <a href="../clash/clash-clients-and-cores.html">客户端与内核演进说明</a>）。</li>
+              <li>确保设备系统时间自动同步，并准备好有效的 HTTPS 订阅地址（注意保密，详见 <a href="../blog/subscription-security-basics.html">订阅安全指南</a>）。</li>
+              <li>若尚未选定节点服务，可先对照 <a href="../recommendations/index.html">15 家机场推荐</a> 或 <a href="../rankings/index.html">横向排行总表</a>。</li>
+            </ul>
+
+            <h2 id="steps">二、分步操作流程</h2>
+            <ol>
+              <li><strong>步骤 1：</strong>打开浏览器扩展管理页检查代理类插件。完成后建议观察客户端状态或日志确认无异常报错。</li><li><strong>步骤 2：</strong>临时停用与 Clash 同时接管的扩展。完成后建议观察客户端状态或日志确认无异常报错。</li><li><strong>步骤 3：</strong>核对 Clash 系统代理端口与扩展端口是否一致。完成后建议观察客户端状态或日志确认无异常报错。</li><li><strong>步骤 4：</strong>重启浏览器标签页复测连通。完成后建议观察客户端状态或日志确认无异常报错。</li>
+            </ol>
+
+            <h2 id="verify">三、验证与常见问题排查</h2>
+            <div class="callout">
+              <strong>验证建议：</strong>切换完成后，分别打开一个常用国内网站与一个目标境外页面，确认国内流量保持直连（<code>DIRECT</code>）、目标流量正常走代理转发。
+            </div>
+            <p>如果遇到节点全部显示 <code>Timeout</code>、网页打不开或配置文件解析报错，请依次对照 <a href="../clash/clash-dns-and-troubleshooting.html">Clash 常见排障清单</a> 与 <a href="clash-log-reading-tutorial.html">日志读取教程</a> 检查。</p>
+          </div>
+
+          <footer class="source-box">
+            <dl>
+              <div><dt>所属栏目</dt><dd><a href="index.html">使用教程</a> · 路由器、排障与开发工具</dd></div>
+              <div><dt>适用平台</dt><dd>Chrome / Edge / Firefox</dd></div>
+              <div><dt>最后更新</dt><dd><time datetime="2026-12-30">2026-12-30</time></dd></div>
+            </dl>
+          </footer>
+
+          <section class="internal-hub-box" aria-label="配套知识与品牌入口">
+            <h3>配套知识与品牌入口</h3>
+            <div class="internal-hub-links">
+              <a class="tag-chip" href="../clash/clash-basics-glossary.html">Clash 基础概念</a>
+              <a class="tag-chip" href="../clash/clash-rules-and-routing.html">规则分流原理</a>
+              <a class="tag-chip" href="windows-clash-quick-start.html">Windows 教程</a>
+              <a class="tag-chip" href="mobile-clash-import-guide.html">移动端教程</a>
+              <a class="tag-chip" href="../reviews/breezenet.html">#1 微风网络</a>
+            </div>
+          </section>
+
+          <nav class="post-pager" aria-label="上一篇与下一篇教程">
+            <a class="pager-link pager-prev" href="clash-git-and-npm-proxy.html" rel="prev"><span class="pager-label">← 上一篇</span><span class="pager-title">为 Git、npm 与 Python 配置本地代理教程</span></a>
+            <a class="pager-link pager-center" href="index.html">教程目录 (30)</a>
+            <a class="pager-link pager-next" href="clash-ipv6-disable-guide.html" rel="next"><span class="pager-label">下一篇 →</span><span class="pager-title">IPv6 环境引发分流异常的排查与处理教程</span></a>
+          </nav>
+        </article>
+
+        <aside class="toc-desktop" aria-label="本页目录">
+          <nav class="sidebar-card">
+            <h2>本页目录</h2>
+            <ul class="toc-list">
+              <li class="toc-depth-2"><a href="#prep">一、开始前准备</a></li>
+              <li class="toc-depth-2"><a href="#steps">二、分步操作流程</a></li>
+              <li class="toc-depth-2"><a href="#verify">三、验证与排查</a></li>
+            </ul>
+          </nav>
+        </aside>
+      </div>
+    </div>
+  
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h2>ClashTizi 机场节点知识库</h2>
+          <p style="color:var(--text-muted);font-size:0.9rem;max-width:38ch;">围绕<strong>机场推荐与clash推荐</strong>整理的轻量化中文知识库，收录 15 家品牌档案、100 篇博客文章与 30 篇使用教程。</p>
+        </div>
+        <div class="footer-col"><h2>核心栏目</h2><ul><li><a href="../recommendations/index.html">机场推荐 (15)</a></li><li><a href="../clash/index.html">Clash 知识库 (4)</a></li><li><a href="../rankings/index.html">机场排行 (15)</a></li><li><a href="../reviews/index.html">机场测评 (16)</a></li></ul></div>
+        <div class="footer-col"><h2>教程与归档</h2><ul><li><a href="index.html">使用教程 (30)</a></li><li><a href="../blog/index.html">博客文章 (100)</a></li><li><a href="../categories/index.html">分类归档</a></li><li><a href="../archive.html">时间归档</a></li><li><a href="../search.html">站内搜索</a></li></ul></div>
+        <div class="footer-col"><h2>站点信息</h2><ul><li><a href="../about.html">关于本站</a></li><li><a href="../contact.html">联系我们</a></li><li><a href="../privacy.html">隐私说明</a></li><li><a href="../sitemap.xml">站点地图 (XML)</a></li><li><a href="../rss.xml">RSS 订阅</a></li><li><a href="../llms.txt">LLMs 索引</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 ClashTizi 机场节点知识库 (clashtizi.pro)</span><span>纯 HTML + 原生 CSS · 全部站内资源使用相对路径</span></div>
+    </div>
+  </footer>
+</body>
+</html>

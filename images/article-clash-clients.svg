@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Clash 客户端与 Mihomo 内核演进图">
+  <rect width="800" height="450" fill="#F0FDF4"/>
+  <rect x="92" y="76" width="616" height="298" rx="22" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+  <text x="400" y="130" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="800" fill="#1D1D1F">内核演进与多平台支持</text>
+  <rect x="136" y="168" width="224" height="72" rx="14" fill="#F5F5F7" stroke="#D1D5DB"/>
+  <text x="248" y="200" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#6E6E73">原版 Clash 内核</text>
+  <text x="248" y="224" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#6E6E73">已归档 · 协议支持旧</text>
+  <path d="M368 204 H426" stroke="#059669" stroke-width="3.5"/>
+  <polygon points="426,196 440,204 426,212" fill="#059669"/>
+  <rect x="444" y="168" width="224" height="72" rx="14" fill="#059669"/>
+  <text x="556" y="200" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Mihomo 兼容内核</text>
+  <text x="556" y="224" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#D1FAE5">VLESS · Hysteria2 · RuleSet</text>
+  <g transform="translate(136,274)">
+    <rect x="0" y="0" width="122" height="46" rx="10" fill="#EEF2FF"/><text x="61" y="29" text-anchor="middle" font-size="14" font-weight="700" font-family="PingFang SC, sans-serif" fill="#4F46E5">Windows</text>
+    <rect x="136" y="0" width="122" height="46" rx="10" fill="#FCE7F3"/><text x="197" y="29" text-anchor="middle" font-size="14" font-weight="700" font-family="PingFang SC, sans-serif" fill="#DB2777">macOS</text>
+    <rect x="272" y="0" width="122" height="46" rx="10" fill="#D1FAE5"/><text x="333" y="29" text-anchor="middle" font-size="14" font-weight="700" font-family="PingFang SC, sans-serif" fill="#065F46">Android</text>
+    <rect x="408" y="0" width="122" height="46" rx="10" fill="#E0F2FE"/><text x="469" y="29" text-anchor="middle" font-size="14" font-weight="700" font-family="PingFang SC, sans-serif" fill="#0369A1">iOS</text>
+  </g>
+</svg>

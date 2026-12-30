@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" role="img" aria-label="Clash 规则分流请求处理流程图">
+  <rect width="840" height="340" fill="#F5F5F7"/>
+  <text x="420" y="38" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#1D1D1F">Clash 规则模式（Rule）请求分流流程示意图</text>
+  <!-- Arrows -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#6E6E73"/>
+    </marker>
+  </defs>
+  <!-- Nodes -->
+  <rect x="38" y="128" width="142" height="84" rx="12" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="109" y="164" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#1D1D1F">本地应用</text>
+  <text x="109" y="189" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#6E6E73">浏览器 / 终端</text>
+
+  <line x1="180" y1="170" x2="232" y2="170" stroke="#6E6E73" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="240" y="118" width="166" height="104" rx="12" fill="#4F46E5"/>
+  <text x="323" y="158" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Clash 内核</text>
+  <text x="323" y="183" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#EEF2FF">系统代理 / TUN</text>
+  <text x="323" y="203" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#EEF2FF">DNS 解析与嗅探</text>
+
+  <line x1="406" y1="170" x2="458" y2="170" stroke="#6E6E73" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <rect x="466" y="128" width="144" height="84" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="538" y="164" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#4F46E5">规则引擎</text>
+  <text x="538" y="189" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#6E6E73">自上而下逐条匹配</text>
+
+  <!-- Branches -->
+  <path d="M610 150 L664 96" stroke="#6E6E73" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M610 170 L664 170" stroke="#6E6E73" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M610 190 L664 244" stroke="#6E6E73" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <rect x="672" y="64" width="134" height="60" rx="10" fill="#EEF2FF" stroke="#6366F1" stroke-width="2"/>
+  <text x="739" y="91" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#3730A3">DIRECT 直连</text>
+  <text x="739" y="111" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#6366F1">局域网与本地流量</text>
+
+  <rect x="672" y="140" width="134" height="60" rx="10" fill="#FDF2F8" stroke="#DB2777" stroke-width="2"/>
+  <text x="739" y="167" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#BE185D">PROXY 节点</text>
+  <text x="739" y="187" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#DB2777">经策略组转发</text>
+
+  <rect x="672" y="216" width="134" height="60" rx="10" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+  <text x="739" y="243" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#DC2626">REJECT 拦截</text>
+  <text x="739" y="263" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" fill="#B91C1C">屏蔽指定规则流量</text>
+
+  <text x="420" y="314" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#6E6E73">说明：规则按书写顺序匹配，命中后立即执行，未命中流量交由末尾 MATCH 规则兜底。</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="机场排行评分方法论与权重分配图">
+  <rect width="800" height="450" fill="#FEF3C7"/>
+  <rect x="90" y="64" width="620" height="322" rx="22" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+  <text x="136" y="118" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="800" fill="#1D1D1F">四维公开权重 · 拒绝黑盒排行</text>
+  <g transform="translate(136,154)" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">
+    <rect x="0" y="0" width="528" height="42" rx="10" fill="#F5F5F7"/><rect x="0" y="0" width="370" height="42" rx="10" fill="#4F46E5"/><text x="16" y="27" fill="#FFFFFF" font-weight="700">稳定性与线路表现</text><text x="510" y="27" text-anchor="end" fill="#1D1D1F" font-weight="800">35%</text>
+    <rect x="0" y="54" width="528" height="42" rx="10" fill="#F5F5F7"/><rect x="0" y="54" width="264" height="42" rx="10" fill="#DB2777"/><text x="16" y="81" fill="#FFFFFF" font-weight="700">性价比与计费透明</text><text x="510" y="81" text-anchor="end" fill="#1D1D1F" font-weight="800">25%</text>
+    <rect x="0" y="108" width="528" height="42" rx="10" fill="#F5F5F7"/><rect x="0" y="108" width="212" height="42" rx="10" fill="#0284C7"/><text x="16" y="135" fill="#FFFFFF" font-weight="700">Clash 兼容度</text><text x="510" y="135" text-anchor="end" fill="#1D1D1F" font-weight="800">20%</text>
+    <rect x="0" y="162" width="528" height="42" rx="10" fill="#F5F5F7"/><rect x="0" y="162" width="212" height="42" rx="10" fill="#059669"/><text x="16" y="189" fill="#FFFFFF" font-weight="700">运营与售后透明度</text><text x="510" y="189" text-anchor="end" fill="#1D1D1F" font-weight="800">20%</text>
+  </g>
+</svg>

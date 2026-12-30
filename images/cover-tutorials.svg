@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="跨平台 Clash 使用教程封面图">
+  <rect width="800" height="450" fill="#F5F5F7"/>
+  <g transform="translate(88,92)">
+    <!-- Step 1 -->
+    <rect x="0" y="0" width="146" height="256" rx="14" fill="#FFFFFF" stroke="#1D1D1F" stroke-width="2"/>
+    <circle cx="73" cy="54" r="24" fill="#4F46E5"/>
+    <text x="73" y="61" text-anchor="middle" font-family="ui-monospace, monospace" font-size="20" font-weight="700" fill="#FFFFFF">01</text>
+    <text x="73" y="114" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#1D1D1F">选定客户端</text>
+    <rect x="26" y="138" width="94" height="10" rx="5" fill="#E5E7EB"/>
+    <rect x="36" y="162" width="74" height="10" rx="5" fill="#E5E7EB"/>
+    <text x="73" y="218" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#6E6E73">Win / Mac / 移动</text>
+    <!-- Step 2 -->
+    <rect x="160" y="0" width="146" height="256" rx="14" fill="#FFFFFF" stroke="#1D1D1F" stroke-width="2"/>
+    <circle cx="233" cy="54" r="24" fill="#4F46E5"/>
+    <text x="233" y="61" text-anchor="middle" font-family="ui-monospace, monospace" font-size="20" font-weight="700" fill="#FFFFFF">02</text>
+    <text x="233" y="114" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#1D1D1F">导入订阅</text>
+    <rect x="186" y="138" width="94" height="10" rx="5" fill="#E5E7EB"/>
+    <rect x="196" y="162" width="74" height="10" rx="5" fill="#E5E7EB"/>
+    <text x="233" y="218" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#6E6E73">URL 与自动更新</text>
+    <!-- Step 3 -->
+    <rect x="320" y="0" width="146" height="256" rx="14" fill="#FFFFFF" stroke="#1D1D1F" stroke-width="2"/>
+    <circle cx="393" cy="54" r="24" fill="#4F46E5"/>
+    <text x="393" y="61" text-anchor="middle" font-family="ui-monospace, monospace" font-size="20" font-weight="700" fill="#FFFFFF">03</text>
+    <text x="393" y="114" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#1D1D1F">配置分流</text>
+    <rect x="346" y="138" width="94" height="10" rx="5" fill="#E5E7EB"/>
+    <rect x="356" y="162" width="74" height="10" rx="5" fill="#E5E7EB"/>
+    <text x="393" y="218" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#6E6E73">规则模式与 TUN</text>
+    <!-- Step 4 -->
+    <rect x="480" y="0" width="146" height="256" rx="14" fill="#4F46E5"/>
+    <circle cx="553" cy="54" r="24" fill="#3730A3"/>
+    <text x="553" y="61" text-anchor="middle" font-family="ui-monospace, monospace" font-size="20" font-weight="700" fill="#4F46E5">04</text>
+    <text x="553" y="114" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">验证排障</text>
+    <rect x="506" y="138" width="94" height="10" rx="5" fill="#DB2777" opacity="0.55"/>
+    <rect x="516" y="162" width="74" height="10" rx="5" fill="#DB2777" opacity="0.4"/>
+    <text x="553" y="218" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" fill="#EEF2FF">连通性与 DNS 检查</text>
+  </g>
+</svg>

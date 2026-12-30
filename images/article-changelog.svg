@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="知识库建站与维护日志时间线">
+  <rect width="800" height="450" fill="#EDE9FE"/>
+  <rect x="110" y="64" width="580" height="322" rx="20" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+  <text x="154" y="114" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="800" fill="#1D1D1F">clashtizi.pro 维护日志</text>
+  <line x1="176" y1="152" x2="176" y2="342" stroke="#DDD6FE" stroke-width="4"/>
+  <circle cx="176" cy="164" r="9" fill="#7C3AED"/>
+  <text x="206" y="169" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#1D1D1F">纯静态 HTML + 原生 CSS 架构上线</text>
+  <circle cx="176" cy="224" r="9" fill="#4F46E5"/>
+  <text x="206" y="229" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#1D1D1F">录入 15 家品牌套餐与独立 TDK 档案</text>
+  <circle cx="176" cy="284" r="9" fill="#DB2777"/>
+  <text x="206" y="289" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#1D1D1F">上线全站内链与上下篇连续阅读导航</text>
+  <circle cx="176" cy="340" r="9" fill="#059669"/>
+  <text x="206" y="345" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="700" fill="#1D1D1F">持续核验更新 · 欢迎勘误反馈</text>
+</svg>
